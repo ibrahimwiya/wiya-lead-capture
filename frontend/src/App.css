@@ -1,0 +1,449 @@
+
+/* =================================
+   WIYA BLINK — LEAD CAPTURE
+================================= */
+
+.landing-page {
+  width: 100%;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background: #f5f6f8;
+  direction: rtl;
+  font-family: 'IBM Plex Sans Arabic', Arial, sans-serif;
+}
+
+/* =================================
+   HERO & LOGO
+================================= */
+
+.hero {
+  width: 100%;
+  background: linear-gradient(
+    145deg,
+    #202e40 0%,
+    #101722 75%
+  );
+  padding: 35px 20px 85px;
+  text-align: center;
+}
+
+.hero-content {
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.blink-logo {
+  display: block;
+  width: 180px;
+  max-width: 65%;
+  height: auto;
+  object-fit: contain;
+  margin: 0 auto;
+  border-radius: 10px;
+}
+
+/* =================================
+   FORM CONTAINER
+================================= */
+
+.form-section {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  padding: 0 20px;
+  margin: -48px auto 0;
+}
+
+.form-card {
+  width: 100%;
+  padding: 28px 24px;
+  background: #ffffff;
+  border: 1px solid #eef0f2;
+  border-radius: 22px;
+  box-shadow: 0 12px 40px rgba(16, 23, 34, 0.07);
+}
+
+/* =================================
+   FORM HEADER
+================================= */
+
+.form-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.form-header h2 {
+  font-size: 23px;
+  font-weight: 700;
+  color: #101722;
+  margin: 0 0 6px;
+}
+
+.form-header p {
+  color: #777e89;
+  font-size: 13px;
+  margin: 0;
+  line-height: 1.7;
+}
+
+/* =================================
+   FORM FIELDS
+================================= */
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #101722;
+  text-align: right;
+}
+
+.form-group input,
+.form-group textarea {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: 45px;
+  padding: 11px 13px;
+  background: #f8f9fa;
+  border: 1px solid #dce0e5;
+  border-radius: 9px;
+  color: #101722;
+  font-family: inherit;
+  font-size: 16px;
+  outline: none;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #9299a3;
+  font-size: 12px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  background: #ffffff;
+  border-color: #d5ad16;
+  box-shadow: 0 0 0 3px rgba(255, 209, 43, 0.18);
+}
+
+.form-group textarea {
+  min-height: 78px;
+  resize: vertical;
+}
+
+.form-group input[dir="ltr"] {
+  text-align: left;
+}
+
+/* =================================
+   CONSENT CHECKBOX
+================================= */
+
+.consent-group {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin: 18px 0;
+  color: #6b7280;
+  font-size: 12px;
+  line-height: 1.8;
+  cursor: pointer;
+}
+
+.consent-group input {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+  margin: 2px 0 0;
+  accent-color: #ffd12b;
+}
+
+/* =================================
+   SUBMIT BUTTON
+================================= */
+
+.submit-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 47px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  background: #ffd12b;
+  color: #101722;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.submit-button:hover {
+  background: #f5c51c;
+}
+
+.submit-button:active {
+  transform: scale(0.98);
+}
+
+.submit-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.submit-button[aria-busy="true"] svg {
+  animation: loading-spin 1s linear infinite;
+}
+
+@keyframes loading-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* =================================
+   PRIVACY
+================================= */
+
+.privacy-text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  text-align: center;
+  font-size: 11px;
+  color: #9299a3;
+  margin: 16px 0 0;
+}
+
+/* =================================
+   ERROR & SUCCESS MESSAGES
+================================= */
+
+.error-message {
+  padding: 12px;
+  margin-bottom: 15px;
+  background: #fff1f2;
+  color: #b91c1c;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.success-message {
+  text-align: center;
+  padding: 20px 0;
+}
+
+.success-message h2 {
+  font-size: 22px;
+  color: #15803d;
+}
+
+.success-message p {
+  font-size: 14px;
+  color: #6b7280;
+  line-height: 1.8;
+  margin-bottom: 24px;
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+.footer {
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 25px 20px 18px;
+  text-align: center;
+  font-family: inherit;
+}
+
+/* =================================
+   CONTACT SECTION
+================================= */
+
+.social-section {
+  width: 100%;
+  margin: 0 auto 20px;
+  text-align: center;
+}
+
+.social-section h3 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #101722;
+  margin: 0 0 18px;
+}
+
+.social-links {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: 12px;
+  width: 100%;
+}
+
+.social-link,
+.social-link:visited {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  text-decoration: none;
+  color: #101722;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.social-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  background: #101722;
+  color: #ffd12b;
+  border-radius: 50%;
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+.social-icon svg {
+  width: 21px;
+  height: 21px;
+  flex-shrink: 0;
+}
+
+.social-link span {
+  color: #101722;
+  text-decoration: none;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.social-link:hover .social-icon {
+  background: #ffd12b;
+  color: #101722;
+  transform: translateY(-3px);
+}
+
+.social-link:active .social-icon {
+  transform: scale(0.92);
+}
+
+.social-link:focus-visible {
+  outline: 2px solid #101722;
+  outline-offset: 4px;
+  border-radius: 8px;
+}
+
+/* =================================
+   COPYRIGHT
+================================= */
+
+.footer-copyright {
+  width: 100%;
+  border-top: 1px solid #dce0e5;
+  padding-top: 15px;
+  margin-top: 20px;
+  font-size: 11px;
+  color: #9299a3;
+  text-align: center;
+}
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 30px 18px 72px;
+  }
+
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .blink-logo {
+    width: 155px;
+  }
+
+  .form-section {
+    padding: 0 18px;
+    margin-top: -42px;
+  }
+
+  .form-card {
+    padding: 24px 20px;
+    border-radius: 18px;
+  }
+
+  .form-header h2 {
+    font-size: 21px;
+  }
+
+  .form-group {
+    margin-bottom: 14px;
+  }
+
+  .footer {
+    padding: 22px 14px 16px;
+  }
+
+  .social-links {
+    gap: 8px;
+  }
+
+  .social-icon {
+    width: 44px;
+    height: 44px;
+  }
+
+  .social-link span {
+    font-size: 10px;
+  }
+
+  .social-section h3 {
+    margin-bottom: 15px;
+  }
+}
+
+/* =================================
+   ACCESSIBILITY
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .landing-page * {
+    transition: none !important;
+    animation: none !important;
+  }
+
+  .social-link:hover .social-icon,
+  .social-link:active .social-icon {
+    transform: none;
+  }
+}
